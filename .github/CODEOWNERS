@@ -1,0 +1,4 @@
+# Owner review for the Atlas pin and the repository's GitHub configuration.
+# Managed as code; changes arrive by pull request from that source.
+/atlas-pin.json @krisztiankoos
+/.github/ @krisztiankoos
